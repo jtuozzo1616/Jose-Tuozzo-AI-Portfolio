@@ -20,6 +20,16 @@ This section contains three core computer vision labs covering Convolutional Neu
 - OpenCV
 - Matplotlib / Seaborn
 
+## Source code and data access
+
+| Lab | Runnable notebook |
+|---|---|
+| CNN image classification | [Chihuahua vs Muffin](Lab05_CNN_Chihuahua_Muffin_JoseTuozzo.ipynb) |
+| Object detection | [Pascal VOC / SSD](Lab06_Orig_ITAI_1378_VOC2007__Dataset_JoseTuozzo_Notebook_LAB_Object_Detection_transfer_learning%282%29_fixed.ipynb) |
+| Vision-language models | [CLIP / BLIP](Lab_08_2025_VLM_Lab_JoseTuozzo%281%29_fixed.ipynb) |
+
+See [Data Access](Data_Access.md) and [dependency list](requirements.txt). Install the dependencies in an isolated environment with `python -m pip install -r requirements.txt` and open a notebook with Jupyter, or follow the notebook-specific Colab install cells. Historical library versions may require adjustments.
+
 ## How to Run
 
 1. Open any notebook in Google Colab or Jupyter Notebook.
@@ -72,3 +82,7 @@ Across these labs, I was responsible for:
 - Documenting findings, interpreting accuracy and loss curves, bounding-box metrics, and explaining model limitations
 
 ## Note: Standard public datasets are referenced in the notebooks rather than uploaded directly to this repository. Dataset names and loading methods are documented inside each notebook.
+
+## Next steps and evaluation scope
+
+Re-run each lab in a fresh runtime, record package versions and dataset provenance, and export per-class metrics and detection examples from an untouched evaluation set. The saved notebooks are course artifacts; this portfolio review did not independently reproduce their full model-training results.
