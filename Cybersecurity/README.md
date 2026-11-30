@@ -22,9 +22,24 @@ This section contains three introductory data analysis projects designed to buil
 - Matplotlib
 - Seaborn
 
+## Code and data
+
+- [Pandas analysis script](Jose_Tuozzo_Pandas101%281%29.py), [saved output](Jose_Tuozzo_Pandas101_output%281%29.txt), [interpretation](Jose_Tuozzo_Pandas101_interpretation%281%29.txt).
+- [Matplotlib notebook](MatPlotLib_JoseTuozzo.ipynb) and [Seaborn notebook](Seaborn_JoseTuozzoIzaguirre.ipynb).
+- The Pandas script reads `PastHires.csv` from the working directory if available; otherwise it uses its built-in 13-row teaching example. No private hiring records are required. For the visualization notebooks, follow the data-loading cells; do not substitute confidential datasets.
+
 ## How to Run
 
-1. Open each notebook in Google Colab or Jupyter Notebook.
+From this directory, install [requirements](requirements.txt) and reproduce the Pandas example:
+
+```bash
+python -m pip install -r requirements.txt
+python 'Jose_Tuozzo_Pandas101(1).py'
+```
+
+Open the visualization notebooks in Jupyter or Colab.
+
+1. Open each visualization notebook in Google Colab or Jupyter Notebook.
 2. Install required libraries (if needed):
 
    !pip install pandas matplotlib seaborn
@@ -64,3 +79,7 @@ In these foundational data-science-for-cybersecurity exercises, I was responsibl
 
 - Ensuring each notebook is readable, reproducible, and aligned with academic best practices
 
+
+## Next steps
+
+Capture deterministic outputs in a clean environment and apply the same techniques to a properly licensed security-event dataset. The teaching examples demonstrate exploratory analysis, not a validated threat-detection model or a hiring decision system.
