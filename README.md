@@ -4,6 +4,12 @@
 
 I develop practical AI systems that connect perception, data analysis, machine learning and human-centered interaction. My focus is on reproducible experiments, interpretable decisions, responsible deployment and integration with physical robotic platforms.
 
+## Start here
+
+[**Instructor review guide**](docs/INSTRUCTOR_REVIEW.md) · [Reproducibility and evidence matrix](docs/PORTFOLIO_VERIFICATION.md) · [Robotics CI results](https://github.com/jtuozzo1616/Jose-Tuozzo-AI-Portfolio/actions/runs/45946977064)
+
+For a quick assessment, start with PiDog's hardware-free checks, then review RoboGuide's retrieval benchmark and NewsBot's executed NLP evidence. Each project documents its data, execution requirements and limitations.
+
 ## Featured projects
 
 | Project | Focus | Evidence / scope |
@@ -51,7 +57,7 @@ Python · Raspberry Pi · PiDog / Robot HAT · SSH · sensor fusion · OpenCV ·
 
 ## Academic ownership and limitations
 
-This portfolio includes individual exercises and group projects. Group results belong to the relevant teams; consult their contribution records for individual responsibilities. Manufacturer examples are attributed to SunFounder. Reported scores are scoped to their recorded datasets; simulations and software-only tests do not imply field validation. Next steps include collecting repeatable physical robot trials, broader independent evaluation, and improving reproducibility of older labs.
+This portfolio includes individual exercises and group projects. Group results belong to the relevant teams; consult the [RoboGuide team contribution record](https://github.com/kimnguyen02/ITAI2377_RoboGuide_Tung-Tung-Saha-Group/blob/main/docs/CONTRIBUTIONS_TEMPLATE.md) and [NewsBot contribution record](ITAI2373-NewsBot-Final/docs/CONTRIBUTIONS.md) for responsibilities and attribution limits. Manufacturer examples are attributed to SunFounder. Reported scores are scoped to their recorded datasets; simulations and software-only tests do not imply field validation. Next steps include collecting repeatable physical robot trials, broader independent evaluation, and improving reproducibility of older labs.
 
 ## Contact
 
