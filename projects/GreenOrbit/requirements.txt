@@ -1,0 +1,4 @@
+numpy
+opencv-python
+# Hardware-only: SunFounder PiDog SDK (includes Robot HAT, Vosk/Piper wrappers),
+# Picamera2 and ALSA aplay; install using the vendor Raspberry Pi instructions.

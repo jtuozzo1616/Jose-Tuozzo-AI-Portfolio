@@ -1,21 +1,31 @@
-# GreenOrbit v3 and Buddy Ultra 3.0 — PiDog Robotics Final Projects
-Houston Community College | ITAI 2374 | December 2026
+# PiDog final robotics projects — Team Edition
+Houston Community College | ITAI 2374 | Fall 2026
 
-## GreenOrbit v3
-Original `bottle_orbit.py` controller. Onboard camera segmentation, independent head tracking, feedback-based approach and orbit, optional gyro-assisted lap estimation, camera recovery. The ultrasonic sensor returned invalid readings; apparent image height is used as a proximity proxy, not physical centimeters.
+**Project team:** José Miguel Tuozzo Izaguirre, Taki Eddine Boubekri, Munachimso Benson.
 
-## Buddy Ultra 3.0
-Recovered original `buddy_ultra.py`, `buddy_autonomy.py` and `buddy_head_scratch.py`. These depend on the previously installed `buddy_repeat.py` and `voice_active_dog.py` runtime, whose original source was not available for this archive. Retain the existing calibrated PiDog runtime.
+## Projects
+- **GreenOrbit v3 — Autonomous Green Bottle Circumnavigation.** Original `bottle_orbit.py` preserved unchanged; HSV segmentation, camera recovery, independent head tracking, locomotion feedback and optional IMU lap estimation. Apparent target size is a proximity proxy, not a calibrated distance.
+- **Buddy Ultra 3.0 — Intelligent Voice-Interactive Quadruped.** Offline command parsing, action sequences, sound routines, guarded movement, and calibrated scratch behavior. Two reconstructed runtime compatibility modules are provided; these are not the original Raspberry Pi files.
 
-## Run
-On a configured Raspberry Pi with PiDog, Robot HAT, Picamera2, OpenCV and NumPy, place source files under ~/pidog/examples. Stop other camera/actuator owners. Begin with --sample, --calibrate, --test-head, --track-only; optionally --spin-test. In a supervised clear area:
+## Collaboration
+John provided assistance through code and technical guidance. Recommendations and ideas from other groups helped the team refine its projects and work toward final project expectations. Individual task allocation and any separate multi-group project are not established.
+
+## Programs and hardware
+`bottle_orbit.py`, `buddy_ultra.py`, `buddy_autonomy.py`, `buddy_head_scratch.py`, `buddy_repeat.py`, `voice_active_dog.py`.
+Raspberry Pi, Robot HAT, OV5647 camera, SH3001 IMU, ultrasonic sensor, sound direction module, dual touch sensors, servos, LEDs and speaker. Sound direction and touch initialization alone do not establish integration into the final algorithms. The ultrasonic sensor returned -2 cm during diagnostics. Buddy blocks unsafe forward motion; GreenOrbit does not depend on ultrasonic range.
+
+## Run and validate
+Install the SunFounder PiDog SDK, Picamera2, OpenCV, NumPy, Vosk and Piper models on a calibrated Raspberry Pi. Use a separate test directory; do not overwrite the installed working runtime. Run programs separately in a supervised clear area.
 ```bash
+python3 -B -m unittest -v test_runtime test_bottle_orbit
+python3 -B -m unittest -v test_integration
+python3 -B buddy_ultra.py --self-test
+python3 -B buddy_head_scratch.py --self-test
+# Hardware, after calibration and supervised acceptance:
 sudo python3 -B -u bottle_orbit.py --laps 0 --max-minutes 10
-sudo python3 -B -u buddy_ultra.py --no-chat --enable-scratch
+sudo python3 -B -u buddy_ultra.py --text --no-chat --quiet
 ```
-Run separately, not concurrently. Ctrl+C stops the orbit. The camera-only design does not provide general obstacle avoidance.
+The local Team Edition passed 22 unit/integration tests and 17 additional parser assertions, plus autonomy and scratch checks. These are software-only results. See HARDWARE_VALIDATION.md. Do not bypass range checks or run in an obstructed area.
 
-## Validation
-10 GreenOrbit offline synthetic tests passed; Buddy Ultra passed 17 additional parser tests, and Buddy Autonomy passed its parser, safety and simulated rover checks. Physical full-orbit completion is student-reported, not independently established by the supplied clips. No quantitative physical accuracy, time or orbit radius is claimed.
-
-Run `python -m unittest -v test_bottle_orbit` and `python buddy_ultra.py --self-test` offline. Physical verification requires an uninterrupted wide-shot video showing the complete circle around the bottle.
+## Deliverables
+The Team Edition archive contains the technical report, slides, edited video, four original physical recordings, and a separately labeled 360-degree concept simulation. The simulation is not physical proof of a complete lap. Binary deliverables are distributed in the submission archive; they are not yet hosted here. The code in this repository is a source release; use the archive for the complete submission.
