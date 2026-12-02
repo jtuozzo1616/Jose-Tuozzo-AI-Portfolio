@@ -27,5 +27,18 @@ sudo python3 -B -u buddy_ultra.py --text --no-chat --quiet
 ```
 The local Team Edition passed 22 unit/integration tests and 17 additional parser assertions, plus autonomy and scratch checks. These are software-only results. See HARDWARE_VALIDATION.md. Do not bypass range checks or run in an obstructed area.
 
-## Deliverables
-The Team Edition archive contains the technical report, slides, edited video, four original physical recordings, and a separately labeled 360-degree concept simulation. The simulation is not physical proof of a complete lap. Binary deliverables are distributed in the submission archive; they are not yet hosted here. The code in this repository is a source release; use the archive for the complete submission.
+## Deliverables — repository edition
+
+| Artifact | Link |
+|---|---|
+| Technical report (9-page compact PDF) | [Download PDF](docs/PiDog_Technical_Report_Repository.pdf) |
+| Technical report (read online) | [Markdown report](docs/TECHNICAL_REPORT.md) |
+| Presentation (12-slide compact PowerPoint) | [Download PPTX](docs/PiDog_Presentation_Repository.pptx) |
+| Presentation outline | [Read slides](docs/PRESENTATION.md) |
+| Concept demonstration (18-second schematic, AVI) | [Download video](media/PiDog_Concept_Demonstration.avi) |
+| Animated schematic preview | [View GIF](media/PiDog_Concept_Preview.gif) |
+| Media scope | [Evidence and publication notes](media/README.md) |
+
+![Conceptual animation of GreenOrbit and Buddy, not physical footage](media/PiDog_Concept_Preview.gif)
+
+The repository edition recreates the technical content in lightweight PDF and PowerPoint files and includes a newly generated conceptual animation. These are **not** the original illustrated report, original slide deck, or edited 2:30 hardware demonstration. Those files and the four original physical recordings remain in the separate Team Edition submission archive. The conceptual animation shows the intended 360-degree trajectory and Buddy's command pipeline, not a measured hardware result. Physical acceptance of the replacement runtime and a separately identified multi-group project remain unverified.
