@@ -1,6 +1,6 @@
 # José Tuozzo | Applied AI & Robotics Portfolio
 
-**Houston Community College · Applied Artificial Intelligence · Academic project portfolio**
+**José Miguel Tuozzo Izaguirre · Artificial Intelligence A.A.S. · Houston Community College · Academic project portfolio**
 
 I develop practical AI systems that connect perception, data analysis, machine learning and human-centered interaction. My focus is on reproducible experiments, interpretable decisions, responsible deployment and integration with physical robotic platforms.
 
@@ -10,10 +10,24 @@ I develop practical AI systems that connect perception, data analysis, machine l
 
 For a quick assessment, start with PiDog's hardware-free checks, then review RoboGuide's retrieval benchmark and NewsBot's executed NLP evidence. Each project documents its data, execution requirements and limitations.
 
+## Course and project map
+
+| Course | Focus and work |
+|---|---|
+| Machine Learning — ITAI 1371 | [Housing data preprocessing and regression foundations](MachineLearning-Projects/README.md) |
+| Computer Vision — ITAI 1378 | [CNN classification, object detection and vision-language models](ComputerVision-ITAI1378/README.md) |
+| AI Applications — ITAI 2372 | [HealthLens AI: explainable educational NLP prototype](https://github.com/jtuozzo1616/HealthLens-AI-Explainable-Symptom-Analysis) |
+| Natural Language Processing — ITAI 2373 | [NewsBot midterm](ITAI2373-NewsBot-Midterm/README.md) and [NewsBot 2.0 final](ITAI2373-NewsBot-Final/README.md) |
+| Robotics — ITAI 2374 | [PiDog labs](ITAI2374-PiDog/README.md) and [GreenOrbit + Buddy final](projects/GreenOrbit/README.md) |
+| Data Science for AI and Robotics — ITAI 2377 | [RoboGuide AI: source-grounded retrieval, feature engineering and evaluation](ITAI2377-RoboGuide/README.md) |
+
+[Presentation and evidence guide](Presentation/README.md) · [Portfolio verification](docs/PORTFOLIO_VERIFICATION.md)
+
 ## Featured projects
 
 | Project | Focus | Evidence / scope |
 |---|---|---|
+| [GreenOrbit + Buddy — ITAI 2374 final](projects/GreenOrbit/README.md) | Camera-based bottle tracking and voice interaction | Team Edition reports 22 software-only unit/integration tests; physical acceptance pending |
 | [PiDog robotics — ITAI 2374](ITAI2374-PiDog/README.md) | Python, quadruped motion, sensor fusion, SSH | Recovered course source code, hardware-independent tests, documented physical observations; integration requires supervised hardware validation |
 | [RoboGuide AI — ITAI 2377](ITAI2377-RoboGuide/README.md) | Evidence-grounded robotics troubleshooting | Development MRR@5 0.7742 → 0.8387; 8-question test slice tied at 1.000; exploratory 43-query benchmark |
 | [NewsBot 2.0 — ITAI 2373](ITAI2373-NewsBot-Final/README.md) | NLP, multilingual retrieval, topic modeling, Streamlit | 90.8% accuracy and 0.9079 macro-F1 on 250 historical BBC articles (3-fold CV); 38 tests in latest canonical CI |
@@ -26,6 +40,8 @@ For a quick assessment, start with PiDog's hardware-free checks, then review Rob
 ## Robotics: from physical control to intelligent assistance
 
 ![Robotics troubleshooting pipeline](ITAI2377-RoboGuide/docs/figures/00_architecture.png)
+
+**Final robotics projects:** [GreenOrbit and Buddy](projects/GreenOrbit/README.md) · [Source](projects/GreenOrbit/bottle_orbit.py) · [Hardware validation limits](projects/GreenOrbit/HARDWARE_VALIDATION.md) · [Team collaboration](projects/GreenOrbit/COLLABORATION.md).
 
 **Physical robotics review:** [Buddy voice and vision experiments](ITAI2374-PiDog/buddy/README.md) · [Historical terminal evidence](ITAI2374-PiDog/evidence/TERMINAL_OBSERVATIONS.md) · [Course coverage](ITAI2374-PiDog/COURSE_COVERAGE.md) · [Notebook reproducibility audit](docs/PORTFOLIO_VERIFICATION.md).
 
