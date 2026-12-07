@@ -37,9 +37,9 @@ The local Team Edition passed 29 unit/integration tests and 17 additional parser
 
 | Artifact | Link |
 |---|---|
-| Technical report (9-page baseline compact PDF) | [Download PDF](docs/PiDog_Technical_Report_Repository.pdf) |
+| Technical report (11-page compact PDF) | [Download PDF](docs/PiDog_Technical_Report_Repository.pdf) |
 | Technical report (read online) | [Markdown report](docs/TECHNICAL_REPORT.md) |
-| Presentation (12-slide baseline compact PowerPoint) | [Download PPTX](docs/PiDog_Presentation_Repository.pptx) |
+| Presentation (15-slide compact PowerPoint) | [Download PPTX](docs/PiDog_Presentation_Repository.pptx) |
 | Presentation outline | [Read slides](docs/PRESENTATION.md) |
 | Concept demonstration (18-second schematic, AVI) | [Download video](media/PiDog_Concept_Demonstration.avi) |
 | Animated schematic preview | [View GIF](media/PiDog_Concept_Preview.gif) |
@@ -53,4 +53,4 @@ The local Team Edition passed 29 unit/integration tests and 17 additional parser
 The repository edition recreates the technical content in lightweight PDF and PowerPoint files and includes a newly generated conceptual animation. These are **not** the original illustrated report, original slide deck, or edited 2:30 hardware demonstration. Those files and the four original physical recordings remain in the separate Team Edition submission archive. The conceptual animation shows the intended 360-degree trajectory and Buddy's command pipeline, not a measured hardware result. Physical acceptance of the replacement runtime and a separately identified multi-group project remain unverified.
 
 
-The enhanced full Team Edition (11-page report, 15-slide deck, edited 2:52 video and original clips) is distributed separately; the compact baseline binary files above do not yet contain the December 7 update. The updated Markdown report and presentation outline do.
+The enhanced full Team Edition (11-page report, 15-slide deck, edited 2:52 video and original clips) is distributed separately; the compact repository PDF and PowerPoint include the December 7 update, as do the Markdown versions. The full illustrated files and edited 2:52 MP4 remain in the separate archive.
