@@ -59,3 +59,15 @@
 - José Miguel Tuozzo Izaguirre • Taki Eddine Boubekri • Munachimso Benson
 - John: code assistance and technical guidance. Other groups: recommendations and ideas.
 - A distinct multi-group artifact is not identified. Physical runtime acceptance remains outstanding.
+
+## December 7 / New engineering highlights
+### Iterations: from failed range sensor to visual control
+- Range-based exploration failed after repeated -2 cm readings. The synthetic range filter passed but the hardware fault persisted.
+- Camera checks succeeded at 640 x 480 and 1280 x 720. Continuous camera operation enabled the reported successful orbit.
+### Breakthrough: keep the camera open while walking and turning
+- CameraWorker continuously acquires frames and reconnects; HeadTracker updates at nominal 20 Hz; Brain coordinates leg actions.
+- Target apparent size 0.45; leftward bearing +75 degrees. Corrections inward, outward or backward are made from fresh visual feedback.
+### Reproducible simulation
+- Original Brain controller: planar model completed 360.16 degrees in 61 decisions, 0.407–0.550 model m.
+- 7 new regression tests; 29/29 unit and integration tests; 17 extra Buddy parser cases.
+- Model values are not physical measurements; full physical lap is team-reported.
